@@ -1,0 +1,1 @@
+import{D as e,Y as t,d as n,y as r,zt as i}from"./index-DIemsG-k.js";import{VolunteerForm as a}from"./VolunteerSetup-BQ31y8gd.js";var o=e();function s(){let{t:e}=i();return(0,o.jsxs)(`div`,{children:[(0,o.jsx)(r,{title:e(`volunteer.profileTitle`),icon:t}),(0,o.jsx)(n,{children:(0,o.jsx)(a,{onDone:()=>{},submitLabel:e(`common.save`)})})]})}export{s as default};

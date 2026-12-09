@@ -1,0 +1,1 @@
+import{D as e,y as t,zt as n}from"./index-DIemsG-k.js";import{t as r}from"./stethoscope-BVYK7bDd.js";import{a as i}from"./cards-BLeTyo8b.js";var a=e();function o(){let{t:e}=n();return(0,a.jsxs)(`div`,{children:[(0,a.jsx)(t,{title:e(`doctors.title`),subtitle:e(`doctors.subtitle`),icon:r}),(0,a.jsx)(i,{})]})}export{o as default};

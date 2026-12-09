@@ -1,0 +1,1 @@
+var e=e=>new Promise(t=>setTimeout(t,e)),t={providerName:`device-only`,async requestCode(){return await e(700),{status:`unavailable`}},async verifyCode(){return{ok:!1,reason:`unavailable`}}};export{t};
