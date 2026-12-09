@@ -104,6 +104,7 @@ test('Hindi, Nepali, high contrast and extra-large text', async ({ page }) => {
 
 test('keyboard: skip link reaches main content', async ({ page }) => {
   await startAsSenior(page);
+  await expect(page.getByRole('button', { name: en.checkin.button })).toBeVisible(); // page settled before the first Tab
   await page.keyboard.press('Tab');
   const skip = page.getByRole('link', { name: en.nav.skipToContent });
   await expect(skip).toBeFocused();

@@ -119,7 +119,7 @@ export default function App() {
   const hydrated = useHydrated();
   if (!hydrated) return <LoadingState />;
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <ErrorBoundary>
         <Suspense fallback={<LoadingState />}>
           <Routes>
